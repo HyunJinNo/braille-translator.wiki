@@ -21,6 +21,7 @@
 
 - [📖 프로젝트 소개](#-프로젝트-소개)
   - [개요](#개요)
+  - [프로젝트 인원](#프로젝트-인원)
   - [프로젝트 기간](#프로젝트-기간)
   - [서비스 대상](#서비스-대상)
 - [💾 주요 기능](#-주요-기능)
@@ -39,6 +40,12 @@
 ### 개요
 
 카메라와 사진을 이용해 한글과 점자 간의 번역을 지원하는 모바일 애플리케이션 서비스입니다. 사용자로 하여금 한글과 점자를 직접 입력할 필요 없이 카메라와 사진을 이용해 간편하게 번역 내용을 확인할 수 있게 돕습니다.
+
+<br />
+
+### 프로젝트 인원
+
+`1명 (HyunJinNo)`
 
 <br />
 
@@ -69,9 +76,23 @@
 
 ### 카메라 번역 기능
 
+<img src="https://github.com/user-attachments/assets/66199056-32b7-4dec-91e9-e0284c320ecd" alt="한글 카메라 번역" width="240px" />
+
+<img src="https://github.com/user-attachments/assets/04e99ea4-9b6f-415c-b11c-a473f16f914c" alt="점자 카메라 번역" width="240px" />
+
+
 ### 이미지 번역 기능
 
+<img src="https://github.com/user-attachments/assets/b00f627b-65bc-48e4-bf86-5e3fe68e0f7d" alt="한글 이미지 번역" width="240px" />
+
+<img src="https://github.com/user-attachments/assets/5f0f2de6-ca70-48e5-b70f-c988f94c6b80" alt="점자 이미지 번역" width ="240px" />
+
+
 ### 번역 기록
+
+<img src="https://github.com/user-attachments/assets/2ad37427-47c8-4e15-adb8-a3f17918e961" alt="번역 기록 조회" width ="240px" />
+
+<img src="https://github.com/user-attachments/assets/ea79635f-6423-45c0-803b-5a78824520dd" alt="번역 기록 북마크 기능과 삭제 기능" width ="240px" />
 
 <br />
 <br />
@@ -87,6 +108,7 @@
 | [💿React Native + env 설정 방법](https://hyunjinno.github.io/posts/react-native-dotenv/)                                                                                                                                        | `env`                 |
 | [💿React Native 프로젝트에 Path Alias 설정 방법](https://hyunjinno.github.io/posts/react-native-path-alias/)                                                                                                                    | `Path Alias`          |
 | [🍞React Native 프로젝트에서 토스트 메시지 직접 구현하기](https://hyunjinno.github.io/posts/react-native-toast/)                                                                                                                | `Toast` `Context API` |
+| [📦React Native APK 빌드 방법](https://hyunjinno.github.io/posts/react-native-apk/)                                                                                                                                             | `APK`                 |
 
 <br />
 <br />
