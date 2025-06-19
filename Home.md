@@ -51,7 +51,7 @@
 
 ### 프로젝트 기간
 
-`2025. 05. 28. ~ 2025. 06. 19.`
+`2025.05.28. ~ 2025.06.19.`
 
 <br />
 
@@ -76,23 +76,25 @@
 
 ### 카메라 번역 기능
 
-<img src="https://github.com/user-attachments/assets/66199056-32b7-4dec-91e9-e0284c320ecd" alt="한글 카메라 번역" width="240px" />
+|                                                       카메라 한글→점자 번역                                                        |                                                       카메라 점자→한글 번역                                                        |
+| :--------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------: |
+| <img src="https://github.com/user-attachments/assets/66199056-32b7-4dec-91e9-e0284c320ecd" alt="한글 카메라 번역" width="240px" /> | <img src="https://github.com/user-attachments/assets/04e99ea4-9b6f-415c-b11c-a473f16f914c" alt="점자 카메라 번역" width="240px" /> |
 
-<img src="https://github.com/user-attachments/assets/04e99ea4-9b6f-415c-b11c-a473f16f914c" alt="점자 카메라 번역" width="240px" />
-
+<br />
 
 ### 이미지 번역 기능
 
-<img src="https://github.com/user-attachments/assets/b00f627b-65bc-48e4-bf86-5e3fe68e0f7d" alt="한글 이미지 번역" width="240px" />
+|                                                          한글 이미지 번역                                                          |                                                          점자 이미지 번역                                                           |
+| :--------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------: |
+| <img src="https://github.com/user-attachments/assets/b00f627b-65bc-48e4-bf86-5e3fe68e0f7d" alt="한글 이미지 번역" width="240px" /> | <img src="https://github.com/user-attachments/assets/5f0f2de6-ca70-48e5-b70f-c988f94c6b80" alt="점자 이미지 번역" width ="240px" /> |
 
-<img src="https://github.com/user-attachments/assets/5f0f2de6-ca70-48e5-b70f-c988f94c6b80" alt="점자 이미지 번역" width ="240px" />
-
+<br />
 
 ### 번역 기록
 
-<img src="https://github.com/user-attachments/assets/2ad37427-47c8-4e15-adb8-a3f17918e961" alt="번역 기록 조회" width ="240px" />
-
-<img src="https://github.com/user-attachments/assets/ea79635f-6423-45c0-803b-5a78824520dd" alt="번역 기록 북마크 기능과 삭제 기능" width ="240px" />
+|                                                          번역 기록 조회                                                           |                                                               북마크 기능과 삭제 기능                                                                |
+| :-------------------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------: |
+| <img src="https://github.com/user-attachments/assets/2ad37427-47c8-4e15-adb8-a3f17918e961" alt="번역 기록 조회" width ="240px" /> | <img src="https://github.com/user-attachments/assets/ea79635f-6423-45c0-803b-5a78824520dd" alt="번역 기록 북마크 기능과 삭제 기능" width ="240px" /> |
 
 <br />
 <br />
