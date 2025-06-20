@@ -1,4 +1,4 @@
-<h1>Braille Translator - 카메라와 사진을 이용하는 점자 번역기</h1>
+<h1>Braille Translator - 점자 번역기</h1>
 
 <br />
 
