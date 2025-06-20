@@ -3,7 +3,7 @@
 <br />
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/8a3ea668-057b-44d2-a789-0970f1225143" alt="logo" />
+  <img src="https://github.com/user-attachments/assets/d7d74c9b-1f43-4d75-8ac3-16810c36ba4a" alt="Braille Translator" />
 </div>
 
 <br />
